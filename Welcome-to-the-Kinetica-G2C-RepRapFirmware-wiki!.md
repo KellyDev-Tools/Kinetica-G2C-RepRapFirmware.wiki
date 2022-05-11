@@ -8,6 +8,6 @@ Needs:
 * Experienced in coders.
 
 My Reasons:
-* I have this board installed in a Reliabuild RB2.
+* I have this board installed in a [Reliabuild RB2](https://reliabuild3d.com/product/rb2-unassembled-frame-kit-rigidbot-2/).
 * I Really want a 3.0+ firmware with new features (Stall detection) (Motion sense Kinematics)+.
 * I want a new WebControl interface.
