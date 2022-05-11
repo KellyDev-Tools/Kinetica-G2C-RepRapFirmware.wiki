@@ -11,3 +11,10 @@ My Reasons:
 * I have this board installed in a modified [Reliabuild RB2](https://reliabuild3d.com/product/rb2-unassembled-frame-kit-rigidbot-2/).
 * I Really want a 3.0+ firmware with new features (Stall detection) (Motion sense Kinematics)+.
 * I want a new WebControl interface.
+
+## Dev Pattern
+All changes will Match Duet3D's current Patterns/Preferences for code style.
+New Functionality other then the bare hardware requirement will not be permitted.
+Branch names will reflect the <current Duet3D dev branch name>-G2C.
+* Current dev branch 3.4-dev-G2C
+G2C commits are added via rebase workflow 
