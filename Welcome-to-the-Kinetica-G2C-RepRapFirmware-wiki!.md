@@ -1,5 +1,3 @@
-# Welcome to the Kinetica-G2C-RepRapFirmware wiki!
-
 I intend to re-implant the hardware definition for the abandon Panucatt Kinetica G2C
 
 In reading the the original changes [here(https://github.com/Panucatt/RepRapFirmware)](https://github.com/Panucatt/RepRapFirmware) I noted several unnecessary modifications and breaks in maintainability and consistency with the design of the RepRapFirmware.
